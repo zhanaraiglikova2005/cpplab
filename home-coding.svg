@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 340" fill="none">
+  <rect width="520" height="340" rx="28" fill="#E5E9DF"/>
+  <circle cx="417" cy="69" r="44" fill="#D6DCD1"/>
+  <circle cx="91" cy="271" r="58" fill="#D9E2DE"/>
+  <path d="M92 246c22-46 48-69 84-73 35-4 55 18 82 20 30 2 47-20 78-19" stroke="#91A99C" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 12"/>
+  <rect x="114" y="77" width="286" height="184" rx="18" fill="#748D83"/>
+  <rect x="129" y="91" width="256" height="151" rx="10" fill="#344740"/>
+  <rect x="144" y="106" width="91" height="14" rx="7" fill="#6F9183"/>
+  <circle cx="350" cy="113" r="5" fill="#C5B28D"/>
+  <circle cx="366" cy="113" r="5" fill="#9FAE9F"/>
+  <path d="M148 139h58M148 155h104M148 171h74M148 187h130" stroke="#C1D0C5" stroke-width="5" stroke-linecap="round"/>
+  <path d="M160 139h21M225 155h45M202 171h23M290 187h31" stroke="#C1A77C" stroke-width="5" stroke-linecap="round"/>
+  <path d="M83 263h348l-29 19H113l-30-19Z" fill="#879A8D"/>
+  <rect x="202" y="265" width="107" height="7" rx="3.5" fill="#C7D0C3"/>
+  <rect x="359" y="46" width="106" height="57" rx="14" fill="#F0E9D9"/>
+  <text x="412" y="83" fill="#60766D" font-family="ui-monospace, monospace" font-size="29" font-weight="700" text-anchor="middle">C++</text>
+  <rect x="35" y="84" width="83" height="58" rx="13" fill="#EDE7DB"/>
+  <path d="m60 104-12 9 12 9M92 104l12 9-12 9M82 99l-9 29" stroke="#788F84" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="385" y="203" width="86" height="55" rx="13" fill="#D7E1DA"/>
+  <path d="M407 221h42M407 233h29M407 245h35" stroke="#8CA297" stroke-width="4" stroke-linecap="round"/>
+</svg>

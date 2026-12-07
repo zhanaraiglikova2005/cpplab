@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 220" fill="none">
+  <rect width="480" height="220" rx="18" fill="#E8E7E2"/>
+  <rect x="50" y="76" width="119" height="64" rx="16" fill="#879D91"/>
+  <text x="109" y="116" fill="#F4F1E8" font-family="ui-monospace,monospace" font-size="24" font-weight="700" text-anchor="middle">if?</text>
+  <path d="M169 108h50m0 0v-48m0 48v49m0-97h42m-42 97h42" stroke="#9EAA9D" stroke-width="5" stroke-linecap="round"/>
+  <rect x="260" y="31" width="144" height="57" rx="15" fill="#B5A486"/>
+  <rect x="260" y="132" width="144" height="57" rx="15" fill="#9AAEAA"/>
+  <text x="332" y="67" fill="#F2EEE3" font-family="sans-serif" font-size="18" font-weight="700" text-anchor="middle">ДА</text>
+  <text x="332" y="168" fill="#F2EEE3" font-family="sans-serif" font-size="18" font-weight="700" text-anchor="middle">НЕТ</text>
+  <circle cx="423" cy="44" r="9" fill="#D4C7A9"/><circle cx="46" cy="177" r="11" fill="#D4DED6"/>
+</svg>

@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>C++Lab — освоение C++ с практикой</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css?v=20261207-lesson-videos">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <button class="brand" data-route="home" aria-label="C++Lab">
+        <span class="brand-mark">&lt;/&gt;</span>
+        <span>C++<b>Lab</b></span>
+      </button>
+      <nav class="main-nav">
+        <button class="nav-item active" data-route="home"><span class="nav-icon">⌂</span><span>Главная</span></button>
+        <button class="nav-item" data-route="courses"><span class="nav-icon">▦</span><span>Все курсы</span></button>
+        <button class="nav-item" data-route="my-courses"><span class="nav-icon">◫</span><span>Мои курсы</span></button>
+        <button class="nav-item" data-route="messages"><span class="nav-icon">✉</span><span>Сообщения</span></button>
+        <button class="nav-item" data-route="achievements"><span class="nav-icon">◇</span><span>Достижения</span></button>
+        <button class="nav-item" data-route="profile"><span class="nav-icon">○</span><span>Личный кабинет</span></button>
+        <button class="nav-item admin-only" data-route="admin" hidden><span class="nav-icon">⚙</span><span>Администрирование</span></button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="mini-progress">
+          <div class="mini-progress-top"><span>Общий прогресс</span><strong id="sideProgress">32%</strong></div>
+          <div class="progress-track"><div id="sideProgressBar" style="width:32%"></div></div>
+        </div>
+        <button class="user-chip" data-route="profile">
+          <span class="avatar" id="sideAvatar">У</span>
+          <span><strong id="sideName">Ученик</strong><small id="sideRole">Начинающий</small></span>
+          <span class="chevron">›</span>
+        </button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="menu-toggle" id="menuToggle" aria-label="Меню">☰</button>
+        <div class="breadcrumbs" id="breadcrumbs">Главная</div>
+        <div class="top-actions">
+          <button class="icon-button" id="searchButton" aria-label="Поиск">⌕</button>
+          <button class="login-button" id="authButton">Войти</button>
+        </div>
+      </header>
+      <section id="app" class="content"></section>
+    </main>
+  </div>
+
+  <button class="site-ai-toggle" id="siteAiToggle" type="button" aria-expanded="false" aria-controls="siteAiPanel">
+    <span aria-hidden="true">✦</span> ИИ-помощник
+  </button>
+  <aside class="site-ai-panel" id="siteAiPanel" role="dialog" aria-labelledby="siteAiTitle" hidden>
+    <header class="site-ai-header">
+      <div>
+        <h2 id="siteAiTitle">Учебный ИИ-помощник</h2>
+        <p>Объясняет — не выполняет задания</p>
+      </div>
+      <button class="site-ai-close" id="siteAiClose" type="button" aria-label="Закрыть помощника">×</button>
+    </header>
+    <p class="site-ai-privacy">Вопрос и краткий контекст страницы отправятся ИИ-провайдеру после нажатия кнопки. Прогресс и профиль не отправляются.</p>
+    <p class="site-ai-context" id="siteAiContext">Помощник доступен на всех страницах.</p>
+    <div class="site-ai-messages" id="siteAiMessages" role="log" aria-live="polite">
+      <div class="site-ai-message assistant">Спросите о C++, текущем курсе или задании. Я объясню тему и дам наводку, но не напишу решение.</div>
+    </div>
+    <form class="site-ai-form" id="siteAiForm">
+      <textarea id="siteAiQuestion" maxlength="500" rows="3" placeholder="Например: что означает это условие?" required></textarea>
+      <button class="primary" id="siteAiSubmit" type="submit">Спросить</button>
+    </form>
+  </aside>
+
+  <div class="modal-backdrop" id="modalBackdrop" hidden>
+    <div class="modal" id="modal"></div>
+  </div>
+  <div class="toast" id="toast" hidden></div>
+  <script src="/app.js?v=20261207-lesson-videos"></script>
+</body>
+</html>
